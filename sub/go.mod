@@ -1,3 +1,3 @@
 module github.com/dorsJfrog/go-vendor-cases/sub
 
-go 1.23
+go 1.24
