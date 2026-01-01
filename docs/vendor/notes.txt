@@ -1,1 +1,0 @@
-file directly in a nested vendor/ (ticket case)
